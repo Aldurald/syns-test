@@ -1,6 +1,24 @@
 /* ESTILOS GENERALES */
 
+img{
+    width: 20%;
+    height: auto;
+    border-radius: 10px;
+    margin: 0;
+}
+
+
 
 
 /* ESTILOS PERSONALIZADOS */
 
+.requisitos{
+    display: flex;
+    flex-direction: column;
+}
+.requisitos div{
+    display: inline-block;
+    margin: 0px;
+    padding: 0px;
+    border: 1px solid black;
+}
